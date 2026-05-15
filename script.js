@@ -1,4 +1,4 @@
-const API = 'http://localhost:5000';
+const API = 'https://aoeliya-fake-news-api.hf.space';
 let batchCount = 0;
 
 /* ── UTILS ── */
